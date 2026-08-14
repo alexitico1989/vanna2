@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Para Vanna ❤️</title>
+
+
+<!-- =====================================
+     GOOGLE FONT
+===================================== -->
+
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet">
+
+
+<!-- =====================================
+     LUCIDE ICONS
+===================================== -->
+
+<script src="https://unpkg.com/lucide@latest"></script>
+
+
+<style>
+
+/* =====================================
+   VARIABLES
+===================================== */
+
+:root {
+
+    --rosa: #f3a6c8;
+
+    --rosa-claro: #ffd6e7;
+
+    --rosa-fuerte: #ed79aa;
+
+    --blanco: #fff8fc;
+
+    --texto: #f8edf3;
+
+    --fondo-1: #080408;
+
+    --fondo-2: #1b0b17;
+
+}
+
+
+/* =====================================
+   RESET
+===================================== */
+
+* {
+
+    box-sizing:
+        border-box;
+
+}
+
+
+html,
+body {
+
+    width:
+        100%;
+
+    height:
+        100%;
+
+    margin:
+        0;
+
+}
+
+
+body {
+
+    min-height:
+        100dvh;
+
+
+    display:
+        flex;
+
+
+    align-items:
+        center;
+
+
+    justify-content:
+        center;
+
+
+    padding:
+        14px;
+
+
+    overflow:
+        hidden;
+
+
+    background:
+
+        radial-gradient(
+            circle at 15% 10%,
+            rgba(163,38,102,0.28),
+            transparent 35%
+        ),
+
+        radial-gradient(
+            circle at 90% 90%,
+            rgba(115,32,85,0.22),
+            transparent 40%
+        ),
+
+        linear-gradient(
+            145deg,
+            var(--fondo-1),
+            var(--fondo-2) 55%,
+            #080408
+        );
+
+
+    color:
+        white;
+
+
+    font-family:
+        "Fredoka",
+        sans-serif;
+
+}
+
+
+/* =====================================
+   PARTÍCULAS
+===================================== */
+
+.particulas {
+
+    position:
+        fixed;
+
+
+    inset:
+        0;
+
+
+    pointer-events:
+        none;
+
+
+    overflow:
+        hidden;
+
+
+    z-index:
+        0;
+
+}
+
+
+.particula {
+
+    position:
+        absolute;
+
+
+    bottom:
+        -20px;
+
+
+    width:
+        5px;
+
+
+    height:
+        5px;
+
+
+    border-radius:
+        50%;
+
+
+    background:
+        rgba(243,166,200,0.4);
+
+
+    filter:
+        blur(1px);
+
+
+    animation:
+        flotar
+        linear
+        infinite;
+
+}
+
+
+.particula:nth-child(1) {
+    left: 8%;
+    animation-duration: 11s;
+}
+
+.particula:nth-child(2) {
+    left: 20%;
+    animation-duration: 14s;
+    animation-delay: 3s;
+}
+
+.particula:nth-child(3) {
+    left: 35%;
+    animation-duration: 10s;
+    animation-delay: 2s;
+}
+
+.particula:nth-child(4) {
+    left: 50%;
+    animation-duration: 16s;
+    animation-delay: 5s;
+}
+
+.particula:nth-child(5) {
+    left: 65%;
+    animation-duration: 12s;
+    animation-delay: 1s;
+}
+
+.particula:nth-child(6) {
+    left: 78%;
+    animation-duration: 15s;
+    animation-delay: 4s;
+}
+
+.particula:nth-child(7) {
+    left: 90%;
+    animation-duration: 13s;
+    animation-delay: 2s;
+}
+
+
+/* =====================================
+   CONTENEDOR
+===================================== */
+
+.contenedor {
+
+    position:
+        relative;
+
+
+    z-index:
+        2;
+
+
+    width:
+        min(92vw, 560px);
+
+
+    max-height:
+        calc(100dvh - 28px);
+
+
+    padding:
+        36px 27px;
+
+
+    display:
+        flex;
+
+
+    flex-direction:
+        column;
+
+
+    justify-content:
+        center;
+
+
+    align-items:
+        center;
+
+
+    text-align:
+        center;
+
+
+    background:
+
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.075),
+            rgba(255,255,255,0.025)
+        );
+
+
+    border:
+        1px solid
+        rgba(255,255,255,0.13);
+
+
+    border-radius:
+        30px;
+
+
+    backdrop-filter:
+        blur(20px);
+
+
+    box-shadow:
+
+        0 30px 90px
+        rgba(0,0,0,0.55),
+
+        inset 0 1px 0
+        rgba(255,255,255,0.06);
+
+
+    animation:
+        entrada
+        1s
+        cubic-bezier(.22,1,.36,1);
+
+}
+
+
+/* =====================================
+   ICONO PRINCIPAL
+===================================== */
+
+.icono-principal {
+
+    width:
+        78px;
+
+
+    height:
+        78px;
+
+
+    flex-shrink:
+        0;
+
+
+    margin:
+        0 auto 17px;
+
+
+    display:
+        flex;
+
+
+    align-items:
+        center;
+
+
+    justify-content:
+        center;
+
+
+    border-radius:
+        50%;
+
+
+    background:
+
+        radial-gradient(
+            circle,
+            rgba(243,166,200,0.16),
+            rgba(243,166,200,0.04)
+        );
+
+
+    border:
+        1px solid
+        rgba(243,166,200,0.28);
+
+
+    color:
+        var(--rosa);
+
+
+    box-shadow:
+
+        0 0 45px
+        rgba(243,166,200,0.13);
+
+
+    animation:
+        aparecerIcono
+        1.1s
+        ease;
+
+}
+
+
+.icono-principal svg {
+
+    width:
+        38px;
+
+
+    height:
+        38px;
+
+
+    stroke-width:
+        1.5;
+
+
+    animation:
+        latido
+        3s
+        ease-in-out
+        infinite;
+
+}
+
+
+/* =====================================
+   TEXTOS
+===================================== */
+
+.pequeno {
+
+    font-size:
+        11px;
+
+
+    letter-spacing:
+        3px;
+
+
+    text-transform:
+        uppercase;
+
+
+    color:
+        var(--rosa);
+
+
+    font-weight:
+        500;
+
+
+    animation:
+        aparecerTexto
+        .8s
+        .25s
+        both;
+
+}
+
+
+h1 {
+
+    margin:
+        13px 0;
+
+
+    font-size:
+        clamp(32px, 8vw, 46px);
+
+
+    line-height:
+        1.1;
+
+
+    font-weight:
+        500;
+
+
+    letter-spacing:
+        -1px;
+
+
+    animation:
+        aparecerTexto
+        .8s
+        .4s
+        both;
+
+}
+
+
+p {
+
+    margin:
+        10px 0;
+
+
+    font-size:
+        17px;
+
+
+    line-height:
+        1.55;
+
+
+    color:
+        var(--texto);
+
+
+    font-weight:
+        300;
+
+
+    animation:
+        aparecerTexto
+        .8s
+        .55s
+        both;
+
+}
+
+
+.destacado {
+
+    color:
+        var(--rosa-claro);
+
+
+    font-weight:
+        500;
+
+}
+
+
+/* =====================================
+   PREGUNTA
+===================================== */
+
+.pregunta {
+
+    margin-top:
+        19px;
+
+
+    font-size:
+        clamp(23px, 6vw, 31px);
+
+
+    color:
+        var(--rosa-claro);
+
+
+    font-weight:
+        500;
+
+
+    line-height:
+        1.25;
+
+
+    animation:
+        aparecerPregunta
+        .9s
+        .8s
+        both;
+
+}
+
+
+/* =====================================
+   BOTONES
+===================================== */
+
+.botones {
+
+    width:
+        100%;
+
+
+    display:
+        flex;
+
+
+    flex-direction:
+        column;
+
+
+    gap:
+        10px;
+
+
+    margin-top:
+        22px;
+
+}
+
+
+.boton {
+
+    width:
+        100%;
+
+
+    min-height:
+        53px;
+
+
+    display:
+        flex;
+
+
+    align-items:
+        center;
+
+
+    justify-content:
+        center;
+
+
+    gap:
+        9px;
+
+
+    border:
+        1px solid
+        rgba(243,166,200,0.28);
+
+
+    border-radius:
+        50px;
+
+
+    color:
+        white;
+
+
+    background:
+        rgba(243,166,200,0.09);
+
+
+    font-family:
+        "Fredoka",
+        sans-serif;
+
+
+    font-size:
+        16px;
+
+
+    font-weight:
+        500;
+
+
+    cursor:
+        pointer;
+
+
+    transition:
+        transform
+        .25s ease,
+
+        background
+        .25s ease,
+
+        box-shadow
+        .25s ease;
+
+}
+
+
+.boton svg {
+
+    width:
+        19px;
+
+
+    height:
+        19px;
+
+}
+
+
+.boton:hover {
+
+    transform:
+        translateY(-3px);
+
+
+    background:
+        rgba(243,166,200,0.17);
+
+
+    box-shadow:
+
+        0 10px 30px
+        rgba(243,166,200,0.10);
+
+}
+
+
+.boton:active {
+
+    transform:
+        scale(.97);
+
+}
+
+
+/* =====================================
+   BOTÓN SECUNDARIO
+===================================== */
+
+.boton.secundario {
+
+    background:
+        rgba(255,255,255,0.035);
+
+
+    border-color:
+        rgba(255,255,255,0.12);
+
+
+    color:
+        rgba(255,255,255,0.72);
+
+
+    font-size:
+        14px;
+
+}
+
+
+.boton.secundario:hover {
+
+    background:
+        rgba(255,255,255,0.07);
+
+}
+
+
+/* =====================================
+   RESPUESTA
+===================================== */
+
+.respuesta {
+
+    animation:
+        respuestaEntrada
+        .7s
+        cubic-bezier(.22,1,.36,1);
+
+}
+
+
+.respuesta .icono-principal {
+
+    animation:
+        pulsoFinal
+        2s
+        ease-in-out
+        infinite;
+
+}
+
+
+.respuesta h1 {
+
+    animation:
+        none;
+
+}
+
+
+.respuesta p {
+
+    animation:
+        none;
+
+}
+
+
+/* =====================================
+   CORAZONES
+===================================== */
+
+.corazon-flotante {
+
+    position:
+        fixed;
+
+
+    pointer-events:
+        none;
+
+
+    z-index:
+        20;
+
+
+    color:
+        var(--rosa);
+
+
+    font-size:
+        20px;
+
+
+    animation:
+        subirCorazon
+        2.5s
+        ease-out
+        forwards;
+
+}
+
+
+/* =====================================
+   ANIMACIONES
+===================================== */
+
+@keyframes entrada {
+
+    from {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(30px)
+            scale(.96);
+
+    }
+
+    to {
+
+        opacity:
+            1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+@keyframes aparecerIcono {
+
+    from {
+
+        opacity:
+            0;
+
+        transform:
+            scale(.65)
+            rotate(-12deg);
+
+    }
+
+    to {
+
+        opacity:
+            1;
+
+        transform:
+            scale(1)
+            rotate(0);
+
+    }
+
+}
+
+
+@keyframes latido {
+
+    0%,
+    100% {
+
+        transform:
+            scale(1);
+
+    }
+
+    50% {
+
+        transform:
+            scale(1.08);
+
+    }
+
+}
+
+
+@keyframes aparecerTexto {
+
+    from {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(12px);
+
+    }
+
+    to {
+
+        opacity:
+            1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+@keyframes aparecerPregunta {
+
+    from {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(18px)
+            scale(.95);
+
+    }
+
+    to {
+
+        opacity:
+            1;
+
+        transform:
+            translateY(0)
+            scale(1);
+
+    }
+
+}
+
+
+@keyframes respuestaEntrada {
+
+    from {
+
+        opacity:
+            0;
+
+        transform:
+            scale(.85)
+            translateY(20px);
+
+    }
+
+    to {
+
+        opacity:
+            1;
+
+        transform:
+            scale(1)
+            translateY(0);
+
+    }
+
+}
+
+
+@keyframes pulsoFinal {
+
+    0%,
+    100% {
+
+        transform:
+            scale(1);
+
+        box-shadow:
+
+            0 0 35px
+            rgba(243,166,200,0.12);
+
+    }
+
+    50% {
+
+        transform:
+            scale(1.08);
+
+        box-shadow:
+
+            0 0 70px
+            rgba(243,166,200,0.28);
+
+    }
+
+}
+
+
+@keyframes flotar {
+
+    0% {
+
+        transform:
+            translateY(0);
+
+        opacity:
+            0;
+
+    }
+
+    10% {
+
+        opacity:
+            .7;
+
+    }
+
+    100% {
+
+        transform:
+            translateY(-110vh);
+
+        opacity:
+            0;
+
+    }
+
+}
+
+
+@keyframes subirCorazon {
+
+    0% {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(0)
+            scale(.6)
+            rotate(0deg);
+
+    }
+
+    15% {
+
+        opacity:
+            1;
+
+    }
+
+    100% {
+
+        opacity:
+            0;
+
+        transform:
+            translateY(-75vh)
+            scale(1.3)
+            rotate(18deg);
+
+    }
+
+}
+
+
+/* =====================================
+   MÓVIL
+===================================== */
+
+@media (max-height: 700px) {
+
+    .contenedor {
+
+        padding:
+            24px 20px;
+
+    }
+
+
+    .icono-principal {
+
+        width:
+            62px;
+
+        height:
+            62px;
+
+        margin-bottom:
+            11px;
+
+    }
+
+
+    .icono-principal svg {
+
+        width:
+            30px;
+
+        height:
+            30px;
+
+    }
+
+
+    h1 {
+
+        font-size:
+            29px;
+
+        margin:
+            8px 0;
+
+    }
+
+
+    p {
+
+        font-size:
+            15px;
+
+        margin:
+            7px 0;
+
+    }
+
+
+    .pregunta {
+
+        font-size:
+            22px;
+
+        margin-top:
+            13px;
+
+    }
+
+
+    .botones {
+
+        margin-top:
+            15px;
+
+    }
+
+
+    .boton {
+
+        min-height:
+            48px;
+
+    }
+
+}
+
+
+@media (max-width: 380px) {
+
+    .contenedor {
+
+        padding:
+            21px 17px;
+
+    }
+
+
+    p {
+
+        font-size:
+            14px;
+
+    }
+
+
+    .pregunta {
+
+        font-size:
+            20px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     PARTÍCULAS
+===================================== -->
+
+<div class="particulas">
+
+    <div class="particula"></div>
+    <div class="particula"></div>
+    <div class="particula"></div>
+    <div class="particula"></div>
+    <div class="particula"></div>
+    <div class="particula"></div>
+    <div class="particula"></div>
+
+</div>
+
+
+
+<!-- =====================================
+     CONTENIDO
+===================================== -->
+
+<div
+    class="contenedor"
+    id="contenido">
+
+
+    <div class="icono-principal">
+
+        <i data-lucide="heart"></i>
+
+    </div>
+
+
+    <div class="pequeno">
+
+        Una última pregunta
+
+    </div>
+
+
+    <h1>
+
+        Vanna...
+
+    </h1>
+
+
+    <p>
+
+        Si llegaste hasta aquí,
+        significa que encontraste
+        el pequeño secreto que dejé
+        para ti.
+
+    </p>
+
+
+    <p>
+
+        Y ahora quiero preguntarte
+        algo que para mí
+        significa mucho.
+
+    </p>
+
+
+    <div class="pregunta">
+
+        ¿Quieres ser mi polola?
+
+    </div>
+
+
+    <div class="botones">
+
+
+        <button
+            class="boton"
+            onclick="decirSi()">
+
+            <i data-lucide="heart"></i>
+
+            Sí, quiero ❤️
+
+        </button>
+
+
+        <button
+            class="boton secundario"
+            onclick="decirPensarlo()">
+
+            <i data-lucide="heart-handshake"></i>
+
+            Quiero pensarlo
+
+        </button>
+
+
+    </div>
+
+
+</div>
+
+
+
+<script>
+
+/* =====================================
+   ICONOS
+===================================== */
+
+lucide.createIcons();
+
+
+
+/* =====================================
+   RESPUESTA: SÍ
+===================================== */
+
+function decirSi() {
+
+
+    const contenido =
+        document.getElementById("contenido");
+
+
+    contenido.style.opacity =
+        "0";
+
+
+    contenido.style.transform =
+        "scale(.94)";
+
+
+    crearCorazones();
+
+
+    setTimeout(() => {
+
+
+        contenido.innerHTML = `
+
+            <div class="respuesta">
+
+
+                <div class="icono-principal">
+
+                    <i data-lucide="heart"></i>
+
+                </div>
+
+
+                <div class="pequeno">
+
+                    Entonces...
+
+                </div>
+
+
+                <h1>
+
+                    Es oficial ❤️
+
+                </h1>
+
+
+                <p>
+
+                    Ahora sí puedo decirlo.
+
+                </p>
+
+
+                <p>
+
+                    <span class="destacado">
+                        Eres mi polola.
+                    </span>
+
+                </p>
+
+
+                <p>
+
+                    Y aunque esto recién comienza,
+                    quiero disfrutar cada momento
+                    que nos quede por vivir.
+
+                </p>
+
+
+                <p>
+
+                    Gracias por decir que sí.
+
+                    <br>
+
+                    ❤️
+
+                </p>
+
+
+            </div>
+
+        `;
+
+
+        lucide.createIcons();
+
+
+        contenido.style.opacity =
+            "1";
+
+
+        contenido.style.transform =
+            "scale(1)";
+
+
+        crearCorazones();
+
+
+    }, 350);
+
+}
+
+
+
+/* =====================================
+   RESPUESTA: PENSARLO
+===================================== */
+
+function decirPensarlo() {
+
+
+    const contenido =
+        document.getElementById("contenido");
+
+
+    contenido.style.opacity =
+        "0";
+
+
+    contenido.style.transform =
+        "scale(.96)";
+
+
+    setTimeout(() => {
+
+
+        contenido.innerHTML = `
+
+            <div class="respuesta">
+
+
+                <div class="icono-principal">
+
+                    <i data-lucide="heart-handshake"></i>
+
+                </div>
+
+
+                <div class="pequeno">
+
+                    Está bien...
+
+                </div>
+
+
+                <h1>
+
+                    No hay apuro.
+
+                </h1>
+
+
+                <p>
+
+                    No quiero que respondas
+                    algo solamente porque
+                    yo te lo estoy preguntando.
+
+                </p>
+
+
+                <p>
+
+                    Quiero que sea algo que
+                    <span class="destacado">
+                        tú también quieras.
+                    </span>
+
+                </p>
+
+
+                <p>
+
+                    Pero sí quería que supieras
+                    que me encantaría que
+                    la respuesta fuera un sí.
+
+                </p>
+
+
+                <button
+                    class="boton"
+                    onclick="volverPregunta()">
+
+                    <i data-lucide="arrow-left"></i>
+
+                    Volver a la pregunta
+
+                </button>
+
+
+            </div>
+
+        `;
+
+
+        lucide.createIcons();
+
+
+        contenido.style.opacity =
+            "1";
+
+
+        contenido.style.transform =
+            "scale(1)";
+
+
+    }, 350);
+
+}
+
+
+
+/* =====================================
+   VOLVER
+===================================== */
+
+function volverPregunta() {
+
+
+    location.reload();
+
+}
+
+
+
+/* =====================================
+   CORAZONES
+===================================== */
+
+function crearCorazones() {
+
+
+    for (
+        let i = 0;
+        i < 16;
+        i++
+    ) {
+
+
+        setTimeout(() => {
+
+
+            const corazon =
+                document.createElement("div");
+
+
+            corazon.className =
+                "corazon-flotante";
+
+
+            corazon.innerHTML =
+                "♥";
+
+
+            corazon.style.left =
+                (10 + Math.random() * 80)
+                + "%";
+
+
+            corazon.style.bottom =
+                "5%";
+
+
+            corazon.style.fontSize =
+                (14 + Math.random() * 18)
+                + "px";
+
+
+            corazon.style.animationDuration =
+                (1.8 + Math.random() * 1.2)
+                + "s";
+
+
+            document.body.appendChild(
+                corazon
+            );
+
+
+            setTimeout(() => {
+
+                corazon.remove();
+
+            }, 3200);
+
+
+        }, i * 90);
+
+    }
+
+}
+
+</script>
+
+</body>
+
+</html>
